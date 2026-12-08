@@ -454,7 +454,7 @@ function Faq() {
         {FAQS.map(([q, a], i) => (
           <div className={`fi ${open === i ? "open" : ""} ${i > 5 && !showAll ? "hide" : ""}`} key={q}>
             <button className="fq" onClick={() => setOpen(open === i ? null : i)} aria-expanded={open === i}>{q}<i className="fas fa-plus" /></button>
-            <div className="fa"><p>{a}</p></div>
+            <div className="faq-answer"><p>{a}</p></div>
           </div>
         ))}
         <button className="btn more" onClick={() => setShowAll(!showAll)}>{showAll ? "Show fewer" : `View all ${FAQS.length} questions`}</button>

@@ -202,9 +202,9 @@ td:nth-child(3){color:var(--muted)}
 .fi.hide{display:none}
 .fq{width:100%;text-align:left;background:none;border:0;padding:20px 24px;font:600 1rem Poppins,sans-serif;color:var(--navy);display:flex;justify-content:space-between;gap:16px;cursor:pointer}
 .fq i{color:var(--orange);transition:.3s}
-.fa{max-height:0;overflow:hidden;transition:max-height .35s}
-.fa p{padding:0 24px 20px;color:var(--muted)}
-.fi.open .fa{max-height:300px}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height .35s}
+.faq-answer p{padding:0 24px 20px;color:var(--muted)}
+.fi.open .faq-answer{max-height:300px}
 .fi.open .fq i{transform:rotate(45deg)}
 .more{display:block;margin:20px auto 0;background:transparent;border:2px solid var(--orange);color:var(--orange);box-shadow:none;transition:all .3s ease}
 .more:hover{background:var(--orange);color:#fff;transform:translateY(-2px)}
