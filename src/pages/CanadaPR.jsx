@@ -472,7 +472,7 @@ function Footer() {
           <div className="footer-logo-text">VJC <span>OVERSEAS</span></div>
           <p>Trusted Canada &amp; Australia PR and Visa Consultants helping students, professionals and families achieve their migration dreams with transparency and expert guidance.</p>
           <div className="social-icons">
-            {[["facebook-f", "Facebook"], ["instagram", "Instagram"], ["linkedin-in", "LinkedIn"], ["youtube", "YouTube"]].map(([i, l]) => <a href="#" aria-label={l} key={l}><i className={`fab fa-${i}`} /></a>)}
+            {[["facebook-f", "Facebook", "https://www.facebook.com/VJCOVERSEAS/"], ["instagram", "Instagram", "https://www.instagram.com/vjcoverseas_/"], ["linkedin-in", "LinkedIn", "https://www.linkedin.com/company/vjc-overseas/"], ["youtube", "YouTube", "https://www.youtube.com/@Vjcoverseas"]].map(([i, l, u]) => <a href={u} target="_blank" rel="noopener noreferrer" aria-label={l} key={l}><i className={`fab fa-${i}`} /></a>)}
           </div>
         </div>
         {OFFICES.map(([h, addr, map]) => (
