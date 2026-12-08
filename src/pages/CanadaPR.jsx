@@ -206,6 +206,7 @@ function LeadForm({ onSuccess }) {
     if (!f.name.trim() || !f.phone.trim() || !f.email.trim() || !f.qual || !f.exp) return setError("Please fill in all required fields.");
     if (!/^\S+@\S+\.\S{2,}$/.test(f.email)) return setError("Enter a valid email address.");
     if (!/^\d{10,13}$/.test(f.phone.replace(/\D/g, ""))) return setError("Enter a valid phone number.");
+    if (!f.resume) return setError("Please upload your resume.");
     // TODO: send `f` (+ f.resume file) to your backend / CRM / Google Sheet here
     setError(""); setF({ name: "", phone: "", email: "", age: "", qual: "", exp: "", desig: "", resume: null }); e.target.reset(); onSuccess();
   };
@@ -244,7 +245,7 @@ function LeadForm({ onSuccess }) {
 
         <label className="vjc-hero__upload vjc-hero__field--full">
           <i className="fas fa-cloud-upload-alt vjc-hero__upload-icon"></i>
-          <span className="vjc-hero__upload-text"><strong className="vjc-hero__upload-strong">Upload resume</strong><small className="vjc-hero__upload-small">{f.resume ? f.resume.name : "PDF or DOC, optional"}</small></span>
+          <span className="vjc-hero__upload-text"><strong className="vjc-hero__upload-strong">Upload resume</strong><small className="vjc-hero__upload-small">{f.resume ? f.resume.name : "PDF or DOC, required"}</small></span>
           <input type="file" name="resume" accept=".pdf,.doc,.docx" hidden onChange={(e) => setF({ ...f, resume: e.target.files[0] || null })} />
         </label>
 
