@@ -161,11 +161,12 @@ h3{color:var(--navy);font-size:1.08rem}
 .step p{color:#b8c4d6;font-size:.93rem}
 /* DOCS */
 .docs{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+#documents{padding:52px 0}
 .muted{color:var(--muted);margin-bottom:24px}
 .doclist{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.doclist li{display:flex;gap:12px;align-items:center;background:var(--bg);padding:13px 16px;border-radius:12px;font-size:.9rem;transition:.25s}
-.doclist li:hover{background:#fff1e6}
-.doclist i{color:var(--orange);width:20px;text-align:center}
+.doclist li{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #e6e9ef;box-shadow:0 6px 18px rgba(11,29,54,.06);padding:10px 14px;border-radius:14px;font-size:.9rem;line-height:1.4;transition:.25s}
+.doclist li:hover{border-color:var(--orange);transform:translateY(-2px)}
+.doclist i{display:grid;place-items:center;flex-shrink:0;width:36px;height:36px;border-radius:10px;background:#fff1e6;color:var(--orange)}
 /* COST */
 .tabs{display:flex;justify-content:center;gap:10px;margin-bottom:30px;flex-wrap:wrap}
 .tabs button{border:0;padding:12px 26px;border-radius:30px;font:600 .95rem Poppins,sans-serif;cursor:pointer;background:var(--bg);color:var(--navy);transition:.25s}
