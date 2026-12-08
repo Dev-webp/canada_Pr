@@ -266,7 +266,7 @@ function Hero({ onSuccess }) {
       </div>
       <div className="vjc-hero__inner">
         <div className="vjc-hero__content rv">
-          <span className="vjc-hero__badge">Canada Permanent Residency</span>
+          <span className="vjc-hero__badge"><i className="fab fa-canadian-maple-leaf" style={{ color: "#e8232f" }}></i> Canada Permanent Residency</span>
           <h1 className="vjc-hero__title">
             <span className="vjc-hero__title-line">Canada PR Consultants</span>
             <span className="vjc-hero__title-sub">in <span className="vjc-hero__title--highlight">Hyderabad &amp; Bangalore</span></span>

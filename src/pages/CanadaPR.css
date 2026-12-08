@@ -253,21 +253,41 @@ footer{background:var(--navy);color:#cfd8e6;padding:70px 6% 26px}
 .vjc-hero__inner{padding-left:2.5vw;padding-right:2.5vw}
 .vjc-hero__cta{flex-wrap:wrap}
 }
-/* Desktop: keep the girl beside the form (not behind it) and the WhatsApp button clear of it */
+/* Desktop hero: matches the approved design */
 @media(min-width:961px){
-.vjc-hero__inner{padding-right:max(72px,4.5vw)}
-.vjc-hero__card{width:min(clamp(420px,30vw,500px),100%);min-width:0}
+.vjc-hero{--vjc-h:max(calc(100svh - 100px),560px);--vjc-card:clamp(420px,34vw,542px);min-height:var(--vjc-h);padding-block:0;background:#0b1d36 url("/images/canada-hero-bg.jpg") center bottom/cover no-repeat}
+.vjc-hero__block,.vjc-hero__skyline{display:none}
+.vjc-hero__inner{min-height:var(--vjc-h);box-sizing:border-box;padding-block:20px;padding-right:max(72px,4.5vw)}
+.vjc-hero__card{width:min(var(--vjc-card),100%);min-width:0;background:rgba(34,48,72,.94)}
 .whatsapp-float{right:12px;width:52px;height:52px;font-size:1.7rem}
 }
 @media(min-width:961px) and (max-width:1199px){
 .vjc-hero__girl-img{display:none}
 }
 @media(min-width:1200px){
-.vjc-hero__girl-img{width:clamp(380px,28vw,520px);height:auto;right:calc(max(72px,4.5vw) + clamp(420px,30vw,500px) - 45px);bottom:-56px}
-.vjc-hero__inner{min-height:max(calc(100svh - var(--nav-h,92px) - 100px),680px)}
+.vjc-hero__girl-img{width:min(35vw,calc((var(--vjc-h) - 24px) * .75),640px);height:auto;right:calc(max(72px,4.5vw) + var(--vjc-card) - 9px);bottom:0}
 }
 @media(min-width:961px) and (max-width:1399px){
 .vjc-hero__card-title{font-size:19px}
+}
+/* Short desktop screens (laptops): fit the whole hero and form on one screen */
+@media(min-width:961px) and (max-height:860px){
+.vjc-hero{background-position:center 15%}
+.vjc-hero__bg::after{content:"";position:absolute;left:0;bottom:0;width:36vw;height:120px;background:url("/images/canada-hero-bg.jpg") left 0 bottom -70px/100vw auto no-repeat;-webkit-mask-image:linear-gradient(to top,#000 55%,transparent),linear-gradient(to right,#000 70%,transparent);-webkit-mask-composite:source-in;mask-image:linear-gradient(to top,#000 55%,transparent),linear-gradient(to right,#000 70%,transparent);mask-composite:intersect}
+@media(max-height:700px){.vjc-hero__bg::after{height:80px;background-position:left 0 bottom -85px}}
+.vjc-hero__badge{margin-bottom:14px}
+.vjc-hero__title{margin-bottom:14px}
+.vjc-hero__subtitle{margin:0 0 18px}
+.vjc-hero__cta{margin-bottom:20px}
+.vjc-hero__stats{padding-top:16px}
+.vjc-hero__card-head{padding:12px 22px 10px}
+.vjc-hero__card-title{margin-bottom:2px;font-size:19px}
+.vjc-hero__card-subtitle{font-size:13.5px}
+.vjc-hero__card-body{padding:14px 20px;gap:9px}
+.vjc-hero__field{height:42px}
+.vjc-hero__upload{padding:7px 14px}
+.vjc-hero__btn--block{margin-top:0;height:46px}
+.vjc-hero__note{margin:0;font-size:13px}
 }
 @media(max-width:960px){
 .menu-toggle{display:block}
