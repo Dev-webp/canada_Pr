@@ -253,6 +253,22 @@ footer{background:var(--navy);color:#cfd8e6;padding:70px 6% 26px}
 .vjc-hero__inner{padding-left:2.5vw;padding-right:2.5vw}
 .vjc-hero__cta{flex-wrap:wrap}
 }
+/* Desktop: keep the girl beside the form (not behind it) and the WhatsApp button clear of it */
+@media(min-width:961px){
+.vjc-hero__inner{padding-right:max(72px,4.5vw)}
+.vjc-hero__card{width:min(clamp(420px,30vw,500px),100%);min-width:0}
+.whatsapp-float{right:12px;width:52px;height:52px;font-size:1.7rem}
+}
+@media(min-width:961px) and (max-width:1199px){
+.vjc-hero__girl-img{display:none}
+}
+@media(min-width:1200px){
+.vjc-hero__girl-img{width:clamp(380px,28vw,520px);height:auto;right:calc(max(72px,4.5vw) + clamp(420px,30vw,500px) - 45px);bottom:-56px}
+.vjc-hero__inner{min-height:max(calc(100svh - var(--nav-h,92px) - 100px),680px)}
+}
+@media(min-width:961px) and (max-width:1399px){
+.vjc-hero__card-title{font-size:19px}
+}
 @media(max-width:960px){
 .menu-toggle{display:block}
 .nav-wrapper{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;padding:20px;gap:18px;display:none;box-shadow:0 10px 20px rgba(0,0,0,.08)}
