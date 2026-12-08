@@ -114,7 +114,7 @@ const WHY = [
 ];
 
 const HERO_FEATURES = [
-  ["fa-award", "16+ years", "Experience"],
+  ["fa-award", "17+ years", "Experience"],
   ["fa-users", "Express Entry & PNP", "All pathways"],
 ];
 
