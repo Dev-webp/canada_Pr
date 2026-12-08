@@ -213,7 +213,7 @@ function LeadForm({ onSuccess }) {
   return (
     <form className="vjc-hero__card rv" id="formfill" onSubmit={submit} noValidate>
       <div className="vjc-hero__card-head">
-        <h2 className="vjc-hero__card-title">Free Canada PR profile assessment</h2>
+        <h2 className="vjc-hero__card-title">Canada PR profile assessment</h2>
         <p className="vjc-hero__card-subtitle">Our team will call you within 24 hours</p>
       </div>
       <div className="vjc-hero__card-body">
@@ -514,7 +514,7 @@ export default function CanadaPR() {
       <WhyLocal />
       <Faq />
       <section><div className="wrap"><div className="cta rv" style={{ position: "relative", overflow: "hidden" }}>
-        <div style={{ position: "relative", zIndex: 1 }}><h2>Ready to move to Canada?</h2><p>Get your free profile assessment today.</p></div>
+        <div style={{ position: "relative", zIndex: 1 }}><h2>Ready to move to Canada?</h2><p>Get your profile assessment today.</p></div>
         <div style={{ position: "relative", zIndex: 1 }}><a href="#formfill" className="btn cta-btn">Check My Eligibility</a></div>
         <div style={{ position: "absolute", right: 0, top: 0, bottom: 0, width: "50%", overflow: "hidden", borderRadius: "0 20px 20px 0" }}><img src="/images/canada-team.jpg" alt="Canada Team" style={{ width: "100%", height: "100%", objectFit: "cover", opacity: 0.25 }} /></div>
       </div></div></section>
